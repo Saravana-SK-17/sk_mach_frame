@@ -44,10 +44,10 @@ const Home = () => {
               Design-focused mechanical engineer with hands-on experience in CAD modeling, assemblies, and engineering analysis. Interested in translating concepts into manufacturable, real-world designs.
             </p>
 
-            {/* Enhanced CTA Buttons */}
+           {/* Enhanced CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-20">
               <Button size="lg" className="btn-primary group px-8 py-4 text-lg font-medium rounded-xl" asChild>
-                <a href="https://drive.google.com/file/d/1vaP13hWB5ib4iUE88uPezqiU0sHgTW1r/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                <a href="https://raw.githubusercontent.com/Saravana-SK-17/Resume/main/Saravanakumar_Murugan_Resume%20(4).pdf" target="_blank" rel="noopener noreferrer">
                   <Download className="mr-3 h-5 w-5 group-hover:animate-bounce" />
                   Download Resume
                 </a>
